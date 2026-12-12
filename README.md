@@ -26,6 +26,5 @@ Nuha Tech (April 2025) 3D designer. Blender and 3D Gaussian Splatting: finishing
 Bachelor's thesis (in progress). A sketch of a platformer level goes in, a playable tilemap comes out. An AI parser reads the sketch, a procedural generator builds the level.
 
 ## Let's connect!
-* **LinkedIn:** [Nadia Tarubarova]([link](https://www.linkedin.com/in/nadia-tarubarova-135706443/))
-* **Telegram:** [@laseiiine](l<img width="1560" height="1641" alt="image" src="https://github.com/user-attachments/assets/d7347423-a176-48f0-b2be-599ceff127fb" />
-ink)
+* **LinkedIn:** [Nadia Tarubarova]((https://www.linkedin.com/in/nadia-tarubarova-135706443/))
+* **Telegram:** [@laseiiine])
