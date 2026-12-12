@@ -12,13 +12,14 @@ UniTrip (2025). 3D tour of the university campus for displays. Unity. 3D environ
 
 Between Shifts (2026) Unity. 3D isometric horror quest-adventure where a young man trapped in an abandoned Soviet sanatorium solves item puzzles and deals with ghostly patients and staff to find a way out. Team project. 
 
+KIPOS (2026) A farm simulation game blending resource management, investigation, and zombie RPG elements. Features a linear narrative campaign driven by player curiosity, where the story is uncovered through environmental storytelling, documents, and NPC interactions. Game Design Team Project. 
+
 Procedural content generation (2025). A biome generator of islands for 3d games, and a platformer where everything is generated proceduraly, including music. Unity, C#.
 
+
 ## Industry Experience
-Game design
 Feodika, Gemenot Studio (April 2026 - July 2026) Narrative designer. Feodika is a narrative global strategy game with simulator elements. Game events, balance, storylines, characters, and dialogues.
 
-3D
 Nuha Tech (April 2025) 3D designer. Blender and 3D Gaussian Splatting: finishing models and furnished objects.
 
 ## Academic Interests
