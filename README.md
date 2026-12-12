@@ -1,6 +1,5 @@
 ## Hii there
-My name is Nadia
-I am a Computer Science student at Innopolis University. I work on games as a developer and as a designer: gameplay, levels, narrative, UI, and 3D.
+My name is Nadia, I am a Computer Science student at Innopolis University. I work on games as a developer and as a designer: gameplay, levels, narrative, UI, and 3D.
 
 
 ## Game Development & Design Projects
