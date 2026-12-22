@@ -3,7 +3,7 @@ My name is Nadia, I am a Computer Science student at Innopolis University. I wor
 
 
 ## Game Development & Design Projects
-##Games
+## Games
 Defendead (2024). 2D tower defence. You defend a bunker from zombies, wave by wave, with different weapons. All sprites are original. Team project, 1.5 months.
 
 Echo (2025). First-person survival shooter on a damaged spaceship. Three levels, from the cryo room to the captain's bridge. Unity (URP), C#, Blender. Movement, weapons, drone AI, UI, puzzles. Team project.
